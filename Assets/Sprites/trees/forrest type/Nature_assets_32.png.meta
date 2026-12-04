@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: 1220005bec7e4ed4583d0206d35a2506
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5286574715866799587
+    second: Nature_assets_32_0
+  - first:
+      213: 4092086378654163140
+    second: Nature_assets_32_1
+  - first:
+      213: -3485606172128343849
+    second: Nature_assets_32_2
+  - first:
+      213: 1453208514422006009
+    second: Nature_assets_32_3
+  - first:
+      213: -6897435720802087246
+    second: Nature_assets_32_4
+  - first:
+      213: -3761627053368775153
+    second: Nature_assets_32_5
+  - first:
+      213: 2929870105481850791
+    second: Nature_assets_32_6
+  - first:
+      213: -3662706237527307731
+    second: Nature_assets_32_7
+  - first:
+      213: 1664049873675801146
+    second: Nature_assets_32_8
+  - first:
+      213: 1845048369261628884
+    second: Nature_assets_32_9
+  - first:
+      213: 2267367392984950645
+    second: Nature_assets_32_10
+  - first:
+      213: -4643400183714936569
+    second: Nature_assets_32_11
+  - first:
+      213: 272713052298348808
+    second: Nature_assets_32_12
+  - first:
+      213: -8102221512437079991
+    second: Nature_assets_32_13
+  - first:
+      213: 8972376743444438180
+    second: Nature_assets_32_14
+  - first:
+      213: 3414418404419378370
+    second: Nature_assets_32_15
+  - first:
+      213: 4115261322528940802
+    second: Nature_assets_32_16
+  - first:
+      213: 3281013439930845503
+    second: Nature_assets_32_17
+  - first:
+      213: 5121676059285055562
+    second: Nature_assets_32_18
+  - first:
+      213: -66719086191896163
+    second: Nature_assets_32_19
+  - first:
+      213: 2226922326949858629
+    second: Nature_assets_32_20
+  - first:
+      213: -9084634269928122899
+    second: Nature_assets_32_21
+  - first:
+      213: 3519457564741237214
+    second: Nature_assets_32_22
+  - first:
+      213: 7609073913511820032
+    second: Nature_assets_32_23
+  - first:
+      213: 5547999044897528143
+    second: Nature_assets_32_24
+  - first:
+      213: 4833209178433991853
+    second: Nature_assets_32_25
+  - first:
+      213: -6747228363561995012
+    second: Nature_assets_32_26
+  - first:
+      213: 3415253407042414868
+    second: Nature_assets_32_27
+  - first:
+      213: 2032008528202292683
+    second: Nature_assets_32_28
+  - first:
+      213: -831617145749812475
+    second: Nature_assets_32_29
+  - first:
+      213: -3113770972204506135
+    second: Nature_assets_32_30
+  - first:
+      213: 36975117869921979
+    second: Nature_assets_32_31
+  - first:
+      213: -7644598251067050342
+    second: Nature_assets_32_32
+  - first:
+      213: 2028781411737857119
+    second: Nature_assets_32_33
+  - first:
+      213: -2878873816686650599
+    second: Nature_assets_32_34
+  - first:
+      213: 2208393375218662857
+    second: Nature_assets_32_35
+  - first:
+      213: 1716442507383640064
+    second: Nature_assets_32_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nature_assets_32_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 382
+        width: 71
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed5dc1d1bfad5940800000000000000
+      internalID: 5286574715866799587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 417
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c065ed61e20ac830800000000000000
+      internalID: 4092086378654163140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 390
+        width: 71
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8816b67a3a0afc0800000000000000
+      internalID: -3485606172128343849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 392
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f062b6c175da2410800000000000000
+      internalID: 1453208514422006009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_4
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 390
+        width: 71
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be408091c26740a0800000000000000
+      internalID: -6897435720802087246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_5
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 388
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e647aff140ccbc0800000000000000
+      internalID: -3761627053368775153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_6
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 385
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af284b765df8a820800000000000000
+      internalID: 2929870105481850791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_7
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 352
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ac39335147b2dc0800000000000000
+      internalID: -3662706237527307731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_8
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 320
+        width: 63
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32daf82b84e71710800000000000000
+      internalID: 1664049873675801146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 319
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddc04367bdea9910800000000000000
+      internalID: 1845048369261628884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_10
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 224
+        width: 89
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577eb2281ae477f10800000000000000
+      internalID: 2267367392984950645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_11
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 224
+        width: 89
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70900bb72245f8fb0800000000000000
+      internalID: -4643400183714936569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_12
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 225
+        width: 89
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8090bdf731fd8c300800000000000000
+      internalID: 272713052298348808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_13
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 224
+        width: 89
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940e8ab36702f8f80800000000000000
+      internalID: -8102221512437079991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 291
+        width: 63
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac5bf74c19448c70800000000000000
+      internalID: 8972376743444438180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_15
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 164
+        width: 71
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc19fdc273726f20800000000000000
+      internalID: 3414418404419378370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 258
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203ed378e585c1930800000000000000
+      internalID: 4115261322528940802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 226
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f394c5e0750888d20800000000000000
+      internalID: 3281013439930845503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 193
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48ee487d39d31740800000000000000
+      internalID: 5121676059285055562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_19
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 128
+        width: 144
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d991bc73857f21ff0800000000000000
+      internalID: -66719086191896163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_20
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 129
+        width: 150
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d8b30ce0e97ee10800000000000000
+      internalID: 2226922326949858629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_21
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 106
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de518929345ece180800000000000000
+      internalID: -9084634269928122899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_22
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 114
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9767c1200a7d030800000000000000
+      internalID: 3519457564741237214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 102
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b3094e86cd89960800000000000000
+      internalID: 7609073913511820032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 109
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49d25d9cb37efc40800000000000000
+      internalID: 5547999044897528143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 106
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da437bde322031340800000000000000
+      internalID: 4833209178433991853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 99
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4727b3d870d52a0800000000000000
+      internalID: -6747228363561995012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_27
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 104
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419a4b001ea656f20800000000000000
+      internalID: 3415253407042414868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_28
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 73
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcddf088df4233c10800000000000000
+      internalID: 2032008528202292683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_29
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 68
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b457eac908574f0800000000000000
+      internalID: -831617145749812475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_30
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 67
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3e3d95cc9a9c4d0800000000000000
+      internalID: -3113770972204506135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_31
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 54
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb63a2e7cac538000800000000000000
+      internalID: 36975117869921979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_32
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 44
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96739ab46ee8e590800000000000000
+      internalID: -7644598251067050342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_33
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 39
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cec8de1fda72c10800000000000000
+      internalID: 2028781411737857119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_34
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 37
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b1833448f2c08d0800000000000000
+      internalID: -2878873816686650599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_35
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 44
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdfb3ef21ac5ae10800000000000000
+      internalID: 2208393375218662857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nature_assets_32_36
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 34
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0009bf9cd5702d710800000000000000
+      internalID: 1716442507383640064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 08a6fcfb7eeffa345892b4bb4e69cfe0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Nature_assets_32_0: 5286574715866799587
+      Nature_assets_32_1: 4092086378654163140
+      Nature_assets_32_10: 2267367392984950645
+      Nature_assets_32_11: -4643400183714936569
+      Nature_assets_32_12: 272713052298348808
+      Nature_assets_32_13: -8102221512437079991
+      Nature_assets_32_14: 8972376743444438180
+      Nature_assets_32_15: 3414418404419378370
+      Nature_assets_32_16: 4115261322528940802
+      Nature_assets_32_17: 3281013439930845503
+      Nature_assets_32_18: 5121676059285055562
+      Nature_assets_32_19: -66719086191896163
+      Nature_assets_32_2: -3485606172128343849
+      Nature_assets_32_20: 2226922326949858629
+      Nature_assets_32_21: -9084634269928122899
+      Nature_assets_32_22: 3519457564741237214
+      Nature_assets_32_23: 7609073913511820032
+      Nature_assets_32_24: 5547999044897528143
+      Nature_assets_32_25: 4833209178433991853
+      Nature_assets_32_26: -6747228363561995012
+      Nature_assets_32_27: 3415253407042414868
+      Nature_assets_32_28: 2032008528202292683
+      Nature_assets_32_29: -831617145749812475
+      Nature_assets_32_3: 1453208514422006009
+      Nature_assets_32_30: -3113770972204506135
+      Nature_assets_32_31: 36975117869921979
+      Nature_assets_32_32: -7644598251067050342
+      Nature_assets_32_33: 2028781411737857119
+      Nature_assets_32_34: -2878873816686650599
+      Nature_assets_32_35: 2208393375218662857
+      Nature_assets_32_36: 1716442507383640064
+      Nature_assets_32_4: -6897435720802087246
+      Nature_assets_32_5: -3761627053368775153
+      Nature_assets_32_6: 2929870105481850791
+      Nature_assets_32_7: -3662706237527307731
+      Nature_assets_32_8: 1664049873675801146
+      Nature_assets_32_9: 1845048369261628884
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

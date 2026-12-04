@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: Weaver_Brother
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: weaver
+  npcName: Lady Mat
+  npcPortrait: {fileID: 21300000, guid: b490fce8de984c946bfbb34ebfd50082, type: 2}
+  dialogLines:
+  - "About my brother... \ndo you remember where he went?"
+  - 'Yes...
+
+    The young man carrying the fish went toward there to your right.'
+  - The Chinese Pier in left
+  - Yes. You should find him there.
+  - Thank you. I think I'm finally close.
+  - Go safely, child. I hope you find him.
+  playerLines: 010001000100
+  speakerNames: []
+  speakerPortraits: []
+  autoProgressLines: 000000
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1

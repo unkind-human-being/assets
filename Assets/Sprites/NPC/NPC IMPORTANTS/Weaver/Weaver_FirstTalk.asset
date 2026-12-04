@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: Weaver_FirstTalk
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: weaver
+  npcName: Lady Mat
+  npcPortrait: {fileID: 21300000, guid: b490fce8de984c946bfbb34ebfd50082, type: 2}
+  dialogLines:
+  - "Assalamu Alaikum, child. \nAre you looking for someone?"
+  - "Wa Alaikum Assalam. \nYes, I'm looking for my brother."
+  - "He was carrying a bunch of fish. \nDid you see him?"
+  - I think I saw him earlier.
+  - Really? Where did he go?
+  - I'll tell you in a moment.
+  - What are you making?
+  - "This is a Tepo, \na traditional woven mat."
+  - It looks beautiful.
+  - Our women have passed this weaving tradition from one generation to another.
+  - Come. Let me show you its story.
+  playerLines: 0001010001000100010000
+  speakerNames: []
+  speakerPortraits: []
+  autoProgressLines: 000000
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1

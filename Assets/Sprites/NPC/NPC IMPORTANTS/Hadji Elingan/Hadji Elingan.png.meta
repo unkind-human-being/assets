@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 3331bda7be484874596f3d6391298783
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6021541936507178862
+    second: Gabbanger 1_0
+  - first:
+      213: 207635501041232476
+    second: Gabbanger 1_1
+  - first:
+      213: 439958763164950904
+    second: Gabbanger 1_2
+  - first:
+      213: -7250811612446893380
+    second: Gabbanger 1_3
+  - first:
+      213: -3167900039053505235
+    second: Gabbanger 1_4
+  - first:
+      213: -7488289377848794350
+    second: Gabbanger 1_5
+  - first:
+      213: 9097142524183577374
+    second: Gabbanger 1_6
+  - first:
+      213: 5777008938876588516
+    second: Gabbanger 1_7
+  - first:
+      213: 848912739959453126
+    second: Gabbanger 1_8
+  - first:
+      213: -7604453487189263150
+    second: Gabbanger 1_9
+  - first:
+      213: -6070687032151127545
+    second: Gabbanger 1_10
+  - first:
+      213: 5781590668190605506
+    second: Gabbanger 1_11
+  - first:
+      213: -2808903346637738458
+    second: Gabbanger 1_12
+  - first:
+      213: 6560771497721497354
+    second: Gabbanger 1_13
+  - first:
+      213: 1571035224026937968
+    second: Gabbanger 1_14
+  - first:
+      213: 3665922966987282098
+    second: Gabbanger 1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gabbanger 1_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 300
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fc0addc70d09350800000000000000
+      internalID: 6021541936507178862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 300
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5aa25a536ba1e200800000000000000
+      internalID: 207635501041232476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 300
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87164420a2c0b1600800000000000000
+      internalID: 439958763164950904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 300
+        width: 58
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba53d24141ff5b90800000000000000
+      internalID: -7250811612446893380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_4
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 203
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d0540e2bb5904d0800000000000000
+      internalID: -3167900039053505235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_5
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 203
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213edf94c70441890800000000000000
+      internalID: -7488289377848794350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_6
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 203
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1300115dea8f3e70800000000000000
+      internalID: 9097142524183577374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_7
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 203
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1def1a50f0c2050800000000000000
+      internalID: 5777008938876588516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 113
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c53696a3a1f7cb00800000000000000
+      internalID: 848912739959453126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_9
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 113
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc7a11f7dd877690800000000000000
+      internalID: -7604453487189263150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_10
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 113
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70acf02ee4690cba0800000000000000
+      internalID: -6070687032151127545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_11
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 113
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0e63e94165c3050800000000000000
+      internalID: 5781590668190605506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_12
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 11
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e6047d945c409d0800000000000000
+      internalID: -2808903346637738458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_13
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 11
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07823eaaea8c0b50800000000000000
+      internalID: 6560771497721497354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_14
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 11
+        width: 54
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a70c966307dc510800000000000000
+      internalID: 1571035224026937968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gabbanger 1_15
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 11
+        width: 55
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6193df389ffd230800000000000000
+      internalID: 3665922966987282098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gabbanger 1_0: 6021541936507178862
+      Gabbanger 1_1: 207635501041232476
+      Gabbanger 1_10: -6070687032151127545
+      Gabbanger 1_11: 5781590668190605506
+      Gabbanger 1_12: -2808903346637738458
+      Gabbanger 1_13: 6560771497721497354
+      Gabbanger 1_14: 1571035224026937968
+      Gabbanger 1_15: 3665922966987282098
+      Gabbanger 1_2: 439958763164950904
+      Gabbanger 1_3: -7250811612446893380
+      Gabbanger 1_4: -3167900039053505235
+      Gabbanger 1_5: -7488289377848794350
+      Gabbanger 1_6: 9097142524183577374
+      Gabbanger 1_7: 5777008938876588516
+      Gabbanger 1_8: 848912739959453126
+      Gabbanger 1_9: -7604453487189263150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

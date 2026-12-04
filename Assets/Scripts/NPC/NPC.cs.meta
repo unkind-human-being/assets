@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 217360ab9faa969449027ae33481a43d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialogData: {instanceID: 0}
+  - dialogPanel: {instanceID: 0}
+  - dialogText: {instanceID: 0}
+  - nameText: {instanceID: 0}
+  - portraitImage: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

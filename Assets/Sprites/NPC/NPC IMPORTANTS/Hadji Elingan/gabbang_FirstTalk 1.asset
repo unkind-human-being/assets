@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: gabbang_FirstTalk 1
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: elingan
+  npcName: Hadji Elingan
+  npcPortrait: {fileID: 6021541936507178862, guid: 3331bda7be484874596f3d6391298783, type: 3}
+  dialogLines:
+  - "Assalamu Alaikum. \nYou look like you're searching for someone."
+  - "Wa Alaikum Assalam. \nYes. I'm looking for my brother."
+  - "Have you seen a young man \ncarrying some fish?"
+  - I think I saw him earlier.
+  - What's that instrument?
+  - This is a Gabbang.
+  - Gabbang?
+  - "Yes...\nTry pressing one of the keys. \nI'll tell you about it."
+  playerLines: 0001010001000100
+  speakerNames: []
+  speakerPortraits: []
+  autoProgressLines: 000000
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1

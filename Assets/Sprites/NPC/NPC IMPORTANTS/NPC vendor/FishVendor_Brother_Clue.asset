@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: FishVendor_Brother_Clue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: FishVendor
+  npcName: Fish Vendor
+  npcPortrait: {fileID: 21300000, guid: d547c8250cb34ca4985d8afe66a56ed0, type: 2}
+  dialogLines:
+  - "Your friend told me \nyou're looking for your younger brother.\nWhat does he
+    look like?"
+  - "He has dark skin, he's taller than me, \nand he's wearing an orange shirt."
+  - "He's carrying a bunch of fish \nbecause we're trying to sell them."
+  - 'An orange shirt... carrying fish...
+
+    Wait. I think I remember him.'
+  - You saw him?!
+  - "I think so.\nI saw a boy matching \nthat description earlier.\n"
+  - "He was carrying fish and \nasking people for directions."
+  - Where did he go?
+  - "I saw him heading toward \nMasjid Jamih.\n"
+  - "He looked like he was trying to \nfind someone there.\nThat's all I know."
+  - "Masjid Jamih... Thank you. \nAt least now I know where to look next."
+  - "You're welcome.\nGo carefully. \nI hope you find your brother."
+  playerLines: 000101000100000100000100
+  speakerNames: []
+  speakerPortraits: []
+  autoProgressLines: 
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1

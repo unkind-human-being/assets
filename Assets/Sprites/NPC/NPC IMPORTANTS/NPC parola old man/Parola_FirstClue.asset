@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: Parola_FirstClue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: ParolaOldMan
+  npcName: Old Man
+  npcPortrait: {fileID: 275282575954913563, guid: 76a59ef996c53c64bb48fae131d5727d, type: 3}
+  dialogLines:
+  - 'Assalamu Alaikum, sir.
+
+    Can we ask you something?'
+  - 'Wa Alaikum Assalam.
+
+    Of course. What is it?'
+  - 'My friend is looking for
+
+    is younger brother.
+
+'
+  - "Have you seen a young man around here \ncarrying a bunch of fish?"
+  - A young man carrying fish...?
+  - 'Hmm... yes.
+
+    I think I saw someone like that earlier.'
+  - You saw him?!
+  - "hmmmm... I think so.....\nDark-skinned, orange shirt, \ncarrying fish, right?"
+  - 'Yes! That''s him!
+
+    Where did he go?'
+  - 'Hmm...
+
+    I''m sorry, but I''m a little busy right now.'
+  - "I've been trying to work on this \nOLD LIGHTHOUSE."
+  playerLines: 0000000000000100010000
+  speakerNames:
+  - Nidz
+  - Old Man
+  - Nidz
+  - Nidz
+  - Old Man
+  - Old Man
+  - 
+  - Old Man
+  - 
+  - Old Man
+  - Old Man
+  speakerPortraits:
+  - {fileID: 21300000, guid: 6d52cd099635b3045b0e9db36404c9b3, type: 2}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  - {fileID: 21300000, guid: 6d52cd099635b3045b0e9db36404c9b3, type: 2}
+  - {fileID: 21300000, guid: 6d52cd099635b3045b0e9db36404c9b3, type: 2}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  - {fileID: 0}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  - {fileID: 0}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  - {fileID: 21300000, guid: aa10967d5a3c74143af9fedaed240ee0, type: 2}
+  autoProgressLines: 0000000000000000000000
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1

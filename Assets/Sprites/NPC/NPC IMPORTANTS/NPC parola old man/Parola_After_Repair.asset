@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09e37e3d9b843ac4db786a359685943a, type: 3}
+  m_Name: Parola_After_Repair
+  m_EditorClassIdentifier: Assembly-CSharp::NPCdialog
+  npcId: ParolaOldMan
+  npcName: Old Man
+  npcPortrait: {fileID: 275282575954913563, guid: 76a59ef996c53c64bb48fae131d5727d, type: 3}
+  dialogLines:
+  - I did it! The lighthouse is working again.
+  - Excellent work, young one.
+  - "Thank you. Now... \ndo you remember where \nmy brother went?"
+  - 'Yes...
+
+    He was looking for you too.'
+  - "He headed toward \nthe main docks, \nwhere the fishing boats are tied."
+  - The docks! I have to go.
+  - Go. And be careful.
+  - Thank you, sir. Assalamu Alaikum.
+  - "Wa Alaikum Assalam. \nMay the light guide you."
+  playerLines: 010001000001000100
+  speakerNames: []
+  speakerPortraits: []
+  autoProgressLines: 000000000000000000
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 8300000, guid: 3404552734f83f24ab819301777e4f66, type: 3}
+  voicePitch: 1
